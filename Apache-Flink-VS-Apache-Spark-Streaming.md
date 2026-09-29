@@ -54,7 +54,7 @@ Here is a side-by-side architectural and functional breakdown to help you choose
 | **Throughput** | High, and scales exceptionally well alongside low latency. | **Very High**, particularly optimal for massive data transfers and high-volume batch dumps. |
 | **State Management** | Fine-grained, native state tracking using **RocksDB** (handles terabytes of shifting state seamlessly). | Managed state built on Spark SQL's internal memory structures and **RocksDB** providers. |
 | **Windowing Types** | Highly versatile: Tumbling, Sliding, **Session, and Global windows**. | Limited out-of-the-box variations: Tumbling and Sliding windows. |
-| **Fault Tolerance** | Uses **Chandy-Lamport distributed snapshots** (lightweight checkpoint barriers that don't pause the stream). | Employs **Write-Ahead Logs (WAL)** and lineage replay via RDD structures. |
+| **Fault Tolerance** | Uses **Chandy-Lamport distributed snapshots** (lightweight checkpoint barriers that don't pause the stream). | Employs **[Write-Ahead Logs (WAL)](https://github.com/Logic-HQ/write-ahead-logging/wiki)** and lineage replay via RDD structures. |
 | **Ecosystem Size** | Smaller but highly specialized for real-time analytics, event-driven apps, and complex event processing (CEP). | **Massive ecosystem** including [Spark MLlib](https://spark.apache.org/mllib/) (Machine Learning) and [GraphX](https://spark.apache.org/graphx/) (Graph Processing). |
 
 
