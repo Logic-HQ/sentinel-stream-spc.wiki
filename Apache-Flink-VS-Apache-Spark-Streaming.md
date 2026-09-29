@@ -45,9 +45,6 @@ The fundamental difference lies in their DNA: Flink is a streaming-first engine 
 
 Here is a side-by-side architectural and functional breakdown to help you choose the right tool for your data pipeline.
 
-## Architectural Breakdown
-
-
 ## **Architectural Breakdown**
 
 | Feature | Apache Flink | Spark Structured Streaming |
