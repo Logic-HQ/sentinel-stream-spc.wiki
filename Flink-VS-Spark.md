@@ -27,11 +27,11 @@ Mostly in cost of machines. Flink scales up and down quite a bit more easily tha
 Streaming Data lakehouse would be built using kafka, flink and iceberg. This could be one of the reasons Databricks acquired tabular.
 
 My decision process:
-Go with Flink if you have many people from API dev background, else go with Spark.
-Go with Flink if you want to have event driven architecture everywhere (so you replace Data and Event Handler with single Flink solution)
 
-Go with Spark if you need nice developer experience
-Go with Spark if you intend to use Delta Lake or Iceberg now
-Go with Spark if you have tons of batch activities.
+- Go with Flink if you have many people from API dev background, else go with Spark.
+- Go with Flink if you want to have event driven architecture everywhere (so you replace Data and Event Handler with single Flink solution)
 
-Or use both - write in beam and run with either. 
+- Go with Spark if you need nice developer experience
+- Go with Spark if you intend to use Delta Lake or Iceberg now
+- Go with Spark if you have tons of batch activities.
+
