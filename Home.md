@@ -3,9 +3,11 @@
 
 ## SentinelStream
 
-[![Python 3.11](https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=fff)](https://python.org)
+[![Python 3.11](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://python.org)
 [![Apache Spark 3.5](https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=fff)](https://apache.org)
-[![Apache Kafka](https://shields.io)](https://apache.org)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000?logo=opentelemetry&logoColor=fff)](#)
+[![Apache Kafka](https://img.shields.io/badge/Apache%20Airflow-017CEE?logo=apacheairflow&logoColor=fff)](https://apache.org)
+
 [![License: MIT](https://shields.io)](https://opensource.org)
 
 **SentinelStream** is a production-grade, end-to-end real-time stream processing architecture centered on **Statistical Process Control (SPC)** and **Multivariate Anomaly Detection**. The pipeline ingests high-frequency IoT sensor telemetry, extracts moving window statistical baselines, conducts point-in-time validation checks, isolates multi-variable drift, and splits clean analytics data from quarantined anomalies.
